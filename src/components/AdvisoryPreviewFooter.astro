@@ -22,24 +22,19 @@ import { contactEmail, navigation, reportUrl, strategicPlanUrl } from '../data/s
 			<p><a href={strategicPlanUrl}>Read the strategic plan <span aria-hidden="true">↗</span></a></p>
 		</div>
 	</div>
-	<div class="container footer-bottom">
-		<p>Neuromorphic Sweden</p>
-		<p>National ecosystem · English</p>
-	</div>
 </footer>
 
 <style>
 	.site-footer {
 		border-top: 1px solid rgb(240 211 90 / 24%);
 		background: #06172c;
-		padding-block: 4rem 1.5rem;
+		padding-block: 4rem;
 	}
 
 	.footer-main {
 		display: grid;
 		grid-template-columns: 1.5fr 0.65fr 1fr;
 		gap: 4rem;
-		padding-bottom: 3rem;
 	}
 
 	.mission {
@@ -79,18 +74,6 @@ import { contactEmail, navigation, reportUrl, strategicPlanUrl } from '../data/s
 
 	a:hover {
 		color: var(--white);
-	}
-
-	.footer-bottom {
-		display: flex;
-		justify-content: space-between;
-		border-top: 1px solid rgb(240 211 90 / 18%);
-		padding-top: 1.25rem;
-	}
-
-	.footer-bottom p {
-		margin: 0;
-		font-size: 0.75rem;
 	}
 
 	@media (max-width: 48rem) {
