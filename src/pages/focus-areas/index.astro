@@ -1,6 +1,6 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import { focusAreas } from '../../data/site';
+import { focusAreas, strategicPlanUrl } from '../../data/site';
 
 const details = [
 	{
@@ -39,6 +39,9 @@ const details = [
 				capabilities could contribute to next-generation intelligent systems. These are directions
 				for collaboration—not claims of finished products.
 			</p>
+			<div class="button-row">
+				<a class="button" href={strategicPlanUrl}>Read the strategic plan <span aria-hidden="true">↗</span></a>
+			</div>
 		</div>
 	</section>
 

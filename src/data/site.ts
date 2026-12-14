@@ -1,7 +1,8 @@
 export const siteBase = '';
 
-export const reportUrl =
-	'https://diva-portal.org/smash/get/diva2%3A2008442/FULLTEXT01.pdf';
+export const reportUrl = `${siteBase}/nips-report/`;
+
+export const strategicPlanUrl = `${siteBase}/strategic-plan/`;
 
 export const contactEmail = 'sabine.mayer@neuromorphic-sweden.se';
 

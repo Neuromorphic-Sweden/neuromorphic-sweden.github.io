@@ -1,6 +1,6 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import { reportUrl } from '../../data/site';
+import { reportUrl, strategicPlanUrl } from '../../data/site';
 
 const nipsUrl = 'https://www.vinnova.se/en/p/neuromorphic-innovation-platform-sweden-nips/';
 const neutecUrl = 'https://www.vinnova.se/en/p/shaping-the-future-with-neuromorphic-technology-neutec-towards-global-leadership-in-next-generation-intelligent-systems/';
@@ -58,7 +58,10 @@ const neutecUrl = 'https://www.vinnova.se/en/p/shaping-the-future-with-neuromorp
 						</div>
 					</dl>
 					<p>Three open workshops engaged around one hundred participants. The resulting focus areas and enabling factors were developed by a broad workgroup and an industrial advisory board.</p>
-					<a class="button secondary" href={neutecUrl}>Vinnova project record <span aria-hidden="true">↗</span></a>
+					<div class="button-row">
+						<a class="button" href={strategicPlanUrl}>Read the strategic plan <span aria-hidden="true">↗</span></a>
+						<a class="button secondary" href={neutecUrl}>Vinnova project record <span aria-hidden="true">↗</span></a>
+					</div>
 				</article>
 			</div>
 		</div>

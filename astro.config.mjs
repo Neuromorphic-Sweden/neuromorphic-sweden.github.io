@@ -5,6 +5,10 @@ let localReviewDev = false;
 
 export default defineConfig({
 	site: 'https://neuromorphic-sweden.se',
+	redirects: {
+		'/nips-report': 'https://diva-portal.org/smash/get/diva2%3A2008442/FULLTEXT01.pdf',
+		'/strategic-plan': '/reports/neuromorphic-sweden-strategic-plan-2035.pdf',
+	},
 	integrations: [{
 		name: 'local-editorial-review',
 		hooks: {

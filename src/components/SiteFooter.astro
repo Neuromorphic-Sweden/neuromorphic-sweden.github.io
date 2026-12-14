@@ -1,6 +1,6 @@
 ---
 import Wordmark from './Wordmark.astro';
-import { contactEmail, navigation, reportUrl } from '../data/site';
+import { contactEmail, navigation, reportUrl, strategicPlanUrl } from '../data/site';
 ---
 
 <footer class="site-footer">
@@ -19,6 +19,7 @@ import { contactEmail, navigation, reportUrl } from '../data/site';
 			<h2>Inquiries</h2>
 			<p><a href={`mailto:${contactEmail}`}>{contactEmail}</a></p>
 			<p><a href={reportUrl}>Read the 2025 national report <span aria-hidden="true">↗</span></a></p>
+			<p><a href={strategicPlanUrl}>Read the strategic plan <span aria-hidden="true">↗</span></a></p>
 		</div>
 	</div>
 	<div class="container footer-bottom">

@@ -1,5 +1,5 @@
 ---
-import { focusAreas, siteBase, reportUrl } from '../data/site';
+import { focusAreas, siteBase, strategicPlanUrl } from '../data/site';
 
 const registrationUrl =
 	'https://docs.google.com/forms/d/e/1FAIpQLSdBfci4M4Rpris6VVJUIw5L1XpzxADHqco56JA_CT_85jLYiw/viewform?usp=dialog';
@@ -25,6 +25,7 @@ const principles = [
 			<div class="button-row hero-actions">
 				<a class="button amber-button" href={`${siteBase}/ecosystem/`}>Explore the ecosystem <span aria-hidden="true">→</span></a>
 				<a class="button ghost-button" href={registrationUrl}>Join the network <span aria-hidden="true">↗</span></a>
+				<a class="button ghost-button" href={strategicPlanUrl}>Strategic plan 2035 <span aria-hidden="true">→</span></a>
 			</div>
 		</div>
 	</div>
@@ -89,7 +90,7 @@ const principles = [
 				<div><dt>2035</dt><dd>shared vision horizon</dd></div>
 			</dl>
 			<div class="button-row">
-				<a class="button amber-button" href={reportUrl}>Read the national report <span aria-hidden="true">↗</span></a>
+				<a class="button amber-button" href={strategicPlanUrl}>Read the strategic plan <span aria-hidden="true">↗</span></a>
 				<a class="button outline-button" href={`${siteBase}/activities/`}>Project history</a>
 			</div>
 		</div>
@@ -119,7 +120,7 @@ const principles = [
 	.hero h1 span { display: block; color: var(--amber); }
 	.hero-lead { max-width: 43rem; margin-bottom: 1rem; color: var(--sand); font-size: clamp(1.1rem, 1.7vw, 1.35rem); line-height: 1.55; }
 	.ecosystem-intro { max-width: 41rem; color: rgb(242 236 220 / 74%); }
-	.hero-actions { margin-top: 2.1rem; }
+	.hero-actions { width: max-content; flex-wrap: nowrap; margin-top: 2.1rem; }
 	.amber-button { border-color: var(--amber); background: var(--amber); color: var(--graphite); }
 	.amber-button:hover { border-color: #f6df78; background: #f6df78; color: var(--graphite); }
 	.ghost-button { border-color: rgb(242 236 220 / 48%); background: rgb(8 31 61 / 34%); color: var(--sand); backdrop-filter: blur(10px); }
@@ -178,6 +179,7 @@ const principles = [
 		.hero-art { object-fit: cover; object-position: 68% center; opacity: .26; filter: blur(2px) saturate(.72) brightness(.72); transform: translateX(6%) scale(.94); -webkit-mask-image: none; mask-image: none; }
 		.hero-wash { background: linear-gradient(90deg, rgb(8 31 61 / 98%), rgb(8 31 61 / 89%)); }
 		.hero-inner, .foundation-grid, .focus-grid { grid-template-columns: 1fr; }
+		.hero-actions { width: auto; flex-wrap: wrap; }
 		.focus-card:last-child { grid-column: auto; }
 	}
 
